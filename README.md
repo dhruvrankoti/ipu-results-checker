@@ -1,6 +1,6 @@
 # GGSIPU Sem 6 Result Checker
 
-Logs into examweb.ggsipu.ac.in, solves the captcha with Gemini, checks if
+Logs into examweb.ggsipu.ac.in, solves the captcha with Groq vision, checks if
 semester 6 results have appeared, emails you if so, then stops for good.
 
 ## How it works
@@ -27,9 +27,9 @@ the captcha every time.
 |---|---|
 | `GGSIPU_USERNAME` | Your exam portal username |
 | `GGSIPU_PASSWORD` | Your exam portal password, plaintext (hashed at runtime, never sent raw) |
-| `GEMINI_API_KEY` | From https://aistudio.google.com/apikey (free tier) |
+| `GROQ_API_KEY` | From https://console.groq.com/keys (free tier) |
 | `SMTP_EMAIL` | Gmail address to send the notification from |
-| `SMTP_APP_PASSWORD` | Gmail **app password**, not your real Gmail password (see below) |
+| `SMTP_APP_PASSWORD` | Gmail **app password**, not your real Gmail password |
 | `NOTIFY_EMAIL` | (optional) where the alert goes, defaults to `SMTP_EMAIL` |
 | `CHECK_INTERVAL_MINUTES` | (optional) default `20` |
 
@@ -47,7 +47,7 @@ pip install -r requirements.txt
 
 export GGSIPU_USERNAME="your_username"
 export GGSIPU_PASSWORD="your_password"
-export GEMINI_API_KEY="your_gemini_key"
+export GROQ_API_KEY="your_groq_api_key"
 export SMTP_EMAIL="youremail@gmail.com"
 export SMTP_APP_PASSWORD="your_16_char_app_password"
 export CHECK_INTERVAL_MINUTES="20"

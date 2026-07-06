@@ -233,8 +233,6 @@ def main():
                     return
                 else:
                     log.info("No sem 6 result yet. Will check again later.")
-                    # DELETE THIS LATER
-                    send_email_notification(smtp_email, smtp_app_password, notify_email)
             else:
                 log.info("Login attempt failed this cycle. Will retry later.")
 
